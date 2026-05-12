@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reserva tu Viaje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Reserva tu Viaje</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="destinos.html">Destinos</a>
+            <a href="reserva.html">Reserva</a>
+        </nav>
+    </header>
+
+    <section class="formulario">
+        <h2>Calculá tu viaje</h2>
+
+        <form onsubmit="calcularReserva(event)">
+            <label>Nombre:</label>
+            <input type="text" id="nombre" required>
+
+            <label>Destino:</label>
+            <select id="destino" required>
+                <option value="">Seleccionar destino</option>
+                <option value="1200">Aurora Boreal - USD 1200</option>
+                <option value="900">Coliseo Romano - USD 900</option>
+                <option value="750">Machu Picchu - USD 750</option>
+                <option value="1000">Miami - USD 1000</option>
+                <option value="1500">Alaska - USD 1500</option>
+            </select>
+
+            <label>Cantidad de personas:</label>
+            <input type="number" id="personas" min="1" required>
+
+            <button type="submit">Calcular reserva</button>
+        </form>
+
+        <div id="resultado"></div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
